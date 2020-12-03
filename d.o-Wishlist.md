@@ -35,3 +35,4 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 
 ## GitHub--
 * Confidential issues (GitHub only has the ability to provide a security policy)
+* Don't own our comment data
