@@ -15,7 +15,7 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 ![Screenshot of a Dependabot update](https://dependabot.com/static/eb991d2434b1b73d4e71145f50359ada/6e898/screenshot.png)
 
 #### Code Scanning Alerts
-* CodeQL Analysishttps://github.com/jsdrupal/js-client/security/code-scanning
+* CodeQL Analysis https://github.com/jsdrupal/js-client/security/code-scanning
 * Other options https://github.com/jsdrupal/js-client/security/code-scanning/setup
 
 ### Project Management
