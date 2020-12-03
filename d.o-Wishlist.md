@@ -31,6 +31,7 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 
 ### Development & Workflow
 * Web IDE https://docs.github.com/en/free-pro-team@latest/github/developing-online-with-codespaces/about-codespaces
+* Run workflows and build steps on tags/releases
 
 #### Code annotations
 This is really confusing on d.o currently e.g. https://www.drupal.org/project/drupal/issues/3167034
