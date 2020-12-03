@@ -30,8 +30,11 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 * Code owners for delegation https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/about-code-owners
 
 ### Development & Workflow
-* This is really confusing on d.o currently e.g. https://www.drupal.org/project/drupal/issues/3167034
 * Web IDE https://docs.github.com/en/free-pro-team@latest/github/developing-online-with-codespaces/about-codespaces
+
+#### Code annotations
+This is really confusing on d.o currently e.g. https://www.drupal.org/project/drupal/issues/3167034
+GitHub can also provide automated annotations - https://github.com/jsdrupal/js-client/pull/2/files
 
 ## GitHub--
 * Confidential issues (GitHub only has the ability to provide a security policy)
