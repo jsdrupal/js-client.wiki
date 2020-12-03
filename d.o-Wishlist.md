@@ -34,6 +34,13 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 * Run workflows and build steps on tags/releases
 * Encrypted secret management for repositories/CI
 
+#### Publishing to npm
+When a release is created of the format v[Semantic version], a GitHub action triggers which publishes to npm. Look on the right hand side of https://github.com/jsdrupal/js-client to see the latest release.
+
+* https://github.com/jsdrupal/js-client/blob/main/.github/workflows/publish-npm.yml
+* https://github.com/jsdrupal/js-client/releases
+* https://github.com/orgs/jsdrupal/packages?repo_name=js-client
+
 #### Code annotations
 This is really confusing on d.o currently e.g. https://www.drupal.org/project/drupal/issues/3167034
 GitHub can also provide automated annotations - https://github.com/jsdrupal/js-client/pull/2/files
