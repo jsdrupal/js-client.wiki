@@ -6,7 +6,7 @@ The docs directory is automatically built and published.
 * https://github.com/jsdrupal/js-client/tree/main/docs
 * https://github.com/jsdrupal/js-client/blob/main/.github/workflows/publish-docs.yml
 * https://github.com/jsdrupal/js-client/actions?query=workflow%3Apublish-docs
-* https://jsdrupal.github.io/js-client/
+* https://jsdrupal.justa.fish/
 
 ### Security
 
