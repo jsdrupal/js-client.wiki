@@ -18,6 +18,25 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 * CodeQL Analysis https://github.com/jsdrupal/js-client/security/code-scanning
 * Other options https://github.com/jsdrupal/js-client/security/code-scanning/setup
 
+#### On Push Security Check
+```
+â¯ git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 1.21 KiB | 1.21 MiB/s, done.
+Total 6 (delta 5), reused 0 (delta 0)
+remote: Resolving deltas: 100% (5/5), completed with 5 local objects.
+remote: 
+remote: GitHub found 1 vulnerability on myorg/myproject's default branch (1 moderate). To find out more, visit:
+remote:      https://github.com/myorg/myproject/network/alert/yarn.lock/highlight.js/open
+remote: 
+To github.com:myorg/myproject.git
+   218fc5425..1a53f9644  no-ticket-fractal -> no-ticket-fractal
+
+```
+
 ### Project Management
 * Kanban boards https://github.com/jsdrupal/js-client/projects
 * Milestones 
