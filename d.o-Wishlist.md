@@ -17,6 +17,7 @@ Dependabot alerts track security vulnerabilities that apply to your repositoryâ€
 #### Code Scanning Alerts
 * CodeQL Analysis https://github.com/jsdrupal/js-client/security/code-scanning
 * Other options https://github.com/jsdrupal/js-client/security/code-scanning/setup
+* Security dependency checks on pull requests
 
 #### On Push Security Check
 ```
@@ -68,3 +69,14 @@ GitHub can also provide automated annotations - https://github.com/jsdrupal/js-c
 ## GitHub--
 * Confidential issues (GitHub only has the ability to provide a security policy)
 * Don't own our comment data
+
+## Existing Drupal.org Workflow Issues
+- Make commit author radios work when merging merge requests, or remove them
+ https://www.drupal.org/project/drupalorg/issues/3177220
+- Update issue status on merge request activity?
+ https://www.drupal.org/project/drupalorg/issues/3178267
+- Bump issueâ€™s updated timestamp on merge request activity
+ https://www.drupal.org/project/drupalorg/issues/3184867
+- If I spend time reviewing an issue with code comments in gitlab committers have to do work to give credit https://www.drupal.org/project/drupalorg/issues/3185250
+- Credit given for merely creating a merge request https://www.drupal.org/project/drupalorg/issues/3185576
+- RTBC retests and merge requests https://www.drupal.org/project/drupalorg/issues/3187193
