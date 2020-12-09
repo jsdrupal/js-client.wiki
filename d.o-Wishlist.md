@@ -54,6 +54,7 @@ To github.com:myorg/myproject.git
 * Run workflows and build steps on tags/releases
 * Encrypted secret management for repositories/CI
 * Flexible e-mail and mobile app notifications, this is currently not available for d.o GitLab https://www.drupal.org/project/infrastructure/issues/3154890
+* Comment reactions - this is really effective for heading towards consensus on issues
 
 #### Publishing to npm
 When a release is created of the format v[Semantic version], a GitHub action triggers which publishes to npm. Look on the right hand side of https://github.com/jsdrupal/js-client to see the latest release.
